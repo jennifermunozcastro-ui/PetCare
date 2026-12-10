@@ -1,0 +1,2 @@
+PASS: recorrido preliminar en Chromium con API simulada: registro, mascota, filtro y detalle, reserva, consulta, cierre de sesión, acceso y catálogo de productos.
+Limitación: se usó React 16 local únicamente para esta comprobación, con adaptación temporal de Fragment. No se distribuye esa versión de React. React 18 y Vitest no pudieron instalarse en este entorno; la prueba no certifica la compilación ni la cobertura final.

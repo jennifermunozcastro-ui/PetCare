@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+petcare-config.php
+.env*
+
+*.bak
+*.zip
+
+servidor/PetCare_base_datos.sql
